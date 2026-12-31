@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Navigation Menu</title>
+<style>
+.header-block {
+    display: block;
+    background-color: #ddd;
+    padding: 12px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+.inline-highlight {
+    display: inline;
+    color: red;
+}
+.nav-inline-block {
+    margin-bottom: 10px;
+}
+.nav-inline-block a {
+    display: inline-block;
+    background-color: lightblue;
+    color: black;
+    text-decoration: none;
+    padding: 6px 12px;
+    margin-right: 6px;
+}
+.nav-float a {
+    float: left;
+    background-color: lightgreen;
+    color: black;
+    text-decoration: none;
+    padding: 6px 12px;
+    margin-right: 6px;
+}
+.clear {
+    clear: both;
+}
+</style>
+</head>
+<body>
+<header class="header-block">
+My <span class="inline-highlight">Website</span> Navigation
+</header>
+<nav class="nav-inline-block">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+<nav class="nav-float">
+<a href="#dashboard">Dashboard</a>
+<a href="#profile">Profile</a>
+<a href="#messages">Messages</a>
+<a href="#logout">Logout</a>
+</nav>
+<div class="clear"></div>
+</body>
+</html>
